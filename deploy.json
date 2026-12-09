@@ -8,7 +8,7 @@
     "deployed_at": "2026-12-09T10:39:20Z",
     "run_id": 48282906489,
     "run_url": "https://github.com/stevengonsalvez/foundry-autonomous-sdlc/actions/runs/48282906489",
-    "status": "deployed",
+    "status": "promoted",
     "pr": 154,
     "issue": 153,
     "includes": [
@@ -25,6 +25,35 @@
     ]
   },
   "prod": {
+    "sha": "cc1d579df3b5977a53cff5f79f08651bf12c04c4",
+    "short": "cc1d579",
+    "version": "main-cc1d579",
+    "built_at": "2026-12-09T10:39:07Z",
+    "promoted_at": "2026-12-09T10:52:59Z",
+    "run_id": 48282906489,
+    "run_attempt": 1,
+    "run_url": "https://github.com/stevengonsalvez/foundry-autonomous-sdlc/actions/runs/48282906489",
+    "gates": [
+      "smoke",
+      "soak"
+    ],
+    "pr": 154,
+    "issue": 153,
+    "tag": "prod/20261209-105259-cc1d579",
+    "includes": [
+      {
+        "pr": 138,
+        "issue": null,
+        "sha": "99278f4a199c3e932b235f20f66e1c72df285e5c"
+      },
+      {
+        "pr": 154,
+        "issue": 153,
+        "sha": "cc1d579df3b5977a53cff5f79f08651bf12c04c4"
+      }
+    ]
+  },
+  "previous_prod": {
     "sha": "98fcd22ea4bfda0ae93898afc55e3f86e022c21d",
     "short": "98fcd22",
     "version": "main-98fcd22",
@@ -48,49 +77,7 @@
       }
     ]
   },
-  "previous_prod": {
-    "sha": "5d7142b9f67d7e9cec16649e7a5657d992e8324b",
-    "short": "5d7142b",
-    "version": "main-5d7142b",
-    "built_at": "2026-10-22T08:18:46Z",
-    "promoted_at": "2026-10-22T08:35:56Z",
-    "run_id": 39746596135,
-    "run_attempt": 1,
-    "run_url": "https://github.com/stevengonsalvez/foundry-autonomous-sdlc/actions/runs/39746596135",
-    "gates": [
-      "smoke",
-      "soak"
-    ],
-    "pr": 135,
-    "issue": null,
-    "tag": "prod/20261022-083556-5d7142b",
-    "includes": [
-      {
-        "pr": 135,
-        "issue": null,
-        "sha": "5d7142b9f67d7e9cec16649e7a5657d992e8324b"
-      }
-    ]
-  },
   "history": [
-    {
-      "at": "2026-10-14T19:56:31Z",
-      "action": "stage",
-      "env": "staging",
-      "sha": "e9a5b24355a150af0c812a8b6ce9e740ba1c4226",
-      "version": "main-e9a5b24",
-      "run_url": "https://github.com/stevengonsalvez/foundry-autonomous-sdlc/actions/runs/38627293782",
-      "reason": "deployed to staging",
-      "issue": null,
-      "pr": 75,
-      "includes": [
-        {
-          "pr": 75,
-          "issue": null,
-          "sha": "e9a5b24355a150af0c812a8b6ce9e740ba1c4226"
-        }
-      ]
-    },
     {
       "at": "2026-10-14T20:09:35Z",
       "action": "promote",
@@ -1149,6 +1136,29 @@
       "version": "main-cc1d579",
       "run_url": "https://github.com/stevengonsalvez/foundry-autonomous-sdlc/actions/runs/48282906489",
       "reason": "deployed to staging",
+      "issue": 153,
+      "pr": 154,
+      "includes": [
+        {
+          "pr": 138,
+          "issue": null,
+          "sha": "99278f4a199c3e932b235f20f66e1c72df285e5c"
+        },
+        {
+          "pr": 154,
+          "issue": 153,
+          "sha": "cc1d579df3b5977a53cff5f79f08651bf12c04c4"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-09T10:52:59Z",
+      "action": "promote",
+      "env": "prod",
+      "sha": "cc1d579df3b5977a53cff5f79f08651bf12c04c4",
+      "version": "main-cc1d579",
+      "run_url": "https://github.com/stevengonsalvez/foundry-autonomous-sdlc/actions/runs/48282906489",
+      "reason": "smoke and soak passed",
       "issue": 153,
       "pr": 154,
       "includes": [
