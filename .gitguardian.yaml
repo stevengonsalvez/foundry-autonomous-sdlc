@@ -11,3 +11,12 @@ secret:
     - agents/tests/coder/test_runner.py
     - agents/tests/test_coder_log.py
     - infra/terraform/modules/keyvault/main.tf
+
+  # deploy/compose/docker-compose.yml (commit b8f9f1ee): docker compose required-variable
+  # references of the form ${NAME:?NAME in .env} (POSTGRES_PASSWORD, DOLT_ROOT_PASSWORD,
+  # DOLT_PASSWORD). ggshield reads the error message after ':?' as a generic password. Run
+  # 47875424846 reported exactly one finding with 3 occurrences and one match hash, which is
+  # the hash below. It identifies compose message text, not a credential (#153).
+  ignored_matches:
+    - name: compose required-variable error text (POSTGRES_PASSWORD, DOLT_ROOT_PASSWORD, DOLT_PASSWORD)
+      match: 3263305dd365e8d07a7ee6a59f5511dd318b804d23bda1152b2f9b2dbcb7dad3
