@@ -14,8 +14,8 @@
       "caption": "Home page status summary chips with counts, In transit selected and the table filtered.",
       "filename": "home-status-chips-desktop.png",
       "route": "home",
-      "sha256": "ae76a16f1d4b9a1d34611436422e1638a00576712bed0dd52e41c5959775b93c",
-      "size": 109899,
+      "sha256": "16c45362bd96c8d25c6dae8ed577caf2b3ab41ea53578d31218517efa365ed70",
+      "size": 109889,
       "state": "home-status-chips",
       "title": "Home, status chips",
       "viewport": "desktop"
@@ -174,8 +174,8 @@
       "caption": "Home page in the default light theme: search form and recent parcels table.",
       "filename": "home-default-desktop.png",
       "route": "home",
-      "sha256": "b0ea8fb8e7ee2061a0805fc4b5597696f4c4e0b4fd01ad3afbfb756855414833",
-      "size": 116706,
+      "sha256": "2f5e8e95aa65d0b50cda5a2e3f38a934e5b8ea2c41972272a548a33ce21624b5",
+      "size": 116692,
       "state": "home-default",
       "title": "Home",
       "viewport": "desktop"
